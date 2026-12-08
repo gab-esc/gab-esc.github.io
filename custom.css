@@ -11,7 +11,7 @@
 body {
 	margin: 2rem auto;
 	background-color: var(--background);
-	max-width: min(54rem, 85%);
+	max-width: min(44rem, 88%);
 	color: var(--text);
 	font-family: var(--font);
 	font-size: var(--font-size);
@@ -33,7 +33,7 @@ nav a {
 }
 
 nav a:hover {
-	color: var(--accent)
+	color: var(--accent);
 }
 
 nav svg {
@@ -41,8 +41,11 @@ nav svg {
 }
 
 main {
-	overflow-x: auto;
-	text-align: justify;
+	text-align: left;
+}
+
+main > p {
+	margin-top: 0;
 }
 
 main a {
@@ -56,7 +59,7 @@ main a {
 }
 
 main a:hover {
-	box-shadow: inset 0 -.3em var(--accent), 0 .1em var(--accent)
+	box-shadow: inset 0 -.3em var(--accent), 0 .1em var(--accent);
 }
 
 .visually-hidden {
@@ -68,7 +71,6 @@ main a:hover {
 }
 
 .home-header {
-	max-width: 35rem;
 	padding-top: 3rem;
 	padding-bottom: 2rem;
 }
@@ -82,7 +84,7 @@ main a:hover {
 	filter: url(#x);
 }
 
-.home-header h1>span {
+.home-header h1 > span {
 	background: var(--primary);
 	padding: 0.64rem;
 	-webkit-box-decoration-break: clone;
@@ -174,9 +176,35 @@ main a:hover {
 	align-items: center;
 }
 
+.post {
+	padding-top: 3rem;
+	padding-bottom: 3rem;
+}
+
+.post h1 {
+	font-weight: 900;
+	font-size: 2.44rem;
+	line-height: 1.15;
+	margin: 0 0 2rem 0;
+	color: var(--background);
+	filter: url(#x);
+}
+
+.post h1 > span {
+	background: var(--primary);
+	padding: 0.64rem;
+	-webkit-box-decoration-break: clone;
+	box-decoration-break: clone;
+}
+
 @media (max-width: 46em) {
-	.home-header h1 {
+	.home-header h1,
+	.post h1 {
 		filter: url(#xs);
+	}
+
+	.post h1 {
+		font-size: 1.9rem;
 	}
 
 	.project-card {
